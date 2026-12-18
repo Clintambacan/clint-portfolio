@@ -1,0 +1,120 @@
+.contact-shell {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(2rem, 5vw, 3.75rem);
+  border-color: rgba(160, 210, 231, 0.34);
+  background: linear-gradient(145deg, rgba(42, 44, 255, 0.2), rgba(15, 8, 75, 0.85));
+}
+
+.contact-shell__glow {
+  position: absolute;
+  top: -120px;
+  right: -80px;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(42, 44, 255, 0.42), transparent 68%);
+  pointer-events: none;
+}
+
+.contact-shell__head {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.contact-cards {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1.05rem 1.15rem;
+  border-radius: var(--radius-md);
+  background: rgba(15, 8, 75, 0.62);
+  border: 1px solid rgba(160, 210, 231, 0.24);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.contact-card:hover {
+  border-color: var(--color-ice);
+  transform: translateY(-2px);
+}
+
+.contact-card__icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: rgba(42, 44, 255, 0.28);
+  border: 1px solid rgba(160, 210, 231, 0.35);
+  color: var(--color-ice);
+}
+
+.contact-card__body {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-card__label {
+  font-size: 0.72rem;
+  font-weight: 300;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-soft);
+}
+
+.contact-card__value {
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--color-white);
+  overflow-wrap: anywhere;
+}
+
+.contact-copy-btn {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(160, 210, 231, 0.28);
+  background: rgba(38, 64, 139, 0.35);
+  color: var(--color-ice);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.contact-copy-btn:hover {
+  background: var(--color-electric);
+  color: var(--color-white);
+}
+
+.contact-actions {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contact-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (max-width: 920px) {
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+}

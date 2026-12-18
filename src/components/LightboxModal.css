@@ -1,0 +1,92 @@
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: grid;
+  place-items: center;
+  padding: clamp(1rem, 3vw, 2.5rem);
+  background: rgba(15, 8, 75, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.lightbox-dialog {
+  position: relative;
+  width: min(920px, 100%);
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 1rem;
+  border-color: rgba(160, 210, 231, 0.42);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(160, 210, 231, 0.45);
+  background: rgba(15, 8, 75, 0.8);
+  color: var(--color-white);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.lightbox-close:hover {
+  background: var(--color-electric);
+  transform: scale(1.06);
+}
+
+.lightbox-media {
+  width: 100%;
+  max-height: 68vh;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: rgba(15, 8, 75, 0.65);
+  display: grid;
+  place-items: center;
+}
+
+.lightbox-media img {
+  width: 100%;
+  max-height: 68vh;
+  object-fit: contain;
+}
+
+.lightbox-caption {
+  padding: 1rem 0.4rem 0.25rem;
+}
+
+.lightbox-caption h3 {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-weight: 700;
+  color: var(--color-white);
+}
+
+.lightbox-sub {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: var(--color-ice);
+}
+
+.lightbox-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.65rem;
+  font-size: 0.82rem;
+  color: var(--color-soft);
+}
+
+.lightbox-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}

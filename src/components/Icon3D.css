@@ -1,0 +1,35 @@
+.icon-3d {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  line-height: 0;
+  transition: transform 0.3s var(--ease-out-expo), filter 0.3s ease;
+}
+
+.icon-3d__img {
+  display: block;
+  object-fit: contain;
+  user-select: none;
+  filter: drop-shadow(0 6px 12px rgba(15, 8, 75, 0.45));
+}
+
+.icon-3d--float {
+  animation: icon3dFloat 4.2s ease-in-out infinite;
+}
+
+@keyframes icon3dFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .icon-3d--float {
+    animation: none;
+  }
+}
